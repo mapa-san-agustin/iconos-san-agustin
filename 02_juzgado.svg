@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Juzgado</title>
+<desc id="desc">Edificio judicial con símbolo de justicia.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M64 17 L108 39 H20 Z" fill="#2878E5"/>
+<path d="M27 43 H101 V51 H27 Z" fill="#53C7E8"/>
+<path d="M34 54 V96 M52 54 V96 M76 54 V96 M94 54 V96" fill="none" stroke="#17324D" stroke-width="7"/>
+<path d="M22 98 H106 V108 H22 Z" fill="#2878E5"/>
+<path d="M64 12 V22" fill="none"/>
+<path d="M64 61 V84 M54 72 H74" stroke="#FFC857" stroke-width="5"/>
+
+</g>
+</svg>

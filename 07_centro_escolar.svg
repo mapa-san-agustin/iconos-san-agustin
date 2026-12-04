@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Centro escolar</title>
+<desc id="desc">Edificio de centro escolar.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M20 47 L64 22 L108 47 Z" fill="#23B878"/>
+<path d="M25 49 H103 V104 H25 Z" fill="#53C7E8"/>
+<path d="M55 72 H73 V104 H55 Z" fill="#F28C45"/>
+<path d="M34 60 H46 V73 H34 Z M82 60 H94 V73 H82 Z" fill="#FFFFFF"/>
+<path d="M18 104 H110 V112 H18 Z" fill="#2878E5"/>
+
+</g>
+</svg>

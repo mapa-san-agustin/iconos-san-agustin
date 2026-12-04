@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Señalización</title>
+<desc id="desc">Poste con señales direccionales.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M31 18 V111" fill="none" stroke="#17324D" stroke-width="8"/>
+<path d="M34 25 H105 L91 45 L105 65 H34 Z" fill="#2878E5"/>
+<path d="M45 35 H83 M45 55 H73" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M34 73 H91 L78 89 L91 105 H34 Z" fill="#FFC857"/>
+<path d="M45 88 H73" fill="none" stroke="#17324D" stroke-width="4"/>
+
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Unidad de Salud</title>
+<desc id="desc">Edificio sanitario con cruz médica.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M22 48 L64 22 L106 48 V105 H22 Z" fill="#53C7E8"/>
+<path d="M14 49 L64 15 L114 49" fill="none" stroke="#2878E5" stroke-width="9"/>
+<path d="M54 53 H74 V66 H87 V84 H74 V97 H54 V84 H41 V66 H54 Z" fill="#E85D75"/>
+<path d="M31 60 H40 V70 H31 Z M88 60 H97 V70 H88 Z" fill="#FFFFFF"/>
+
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Policía</title>
+<desc id="desc">Escudo representativo de seguridad pública.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M64 14 L101 27 V57 C101 82 84 101 64 112 C44 101 27 82 27 57 V27 Z" fill="#2878E5"/>
+<path d="M64 26 L88 35 V57 C88 74 78 88 64 97 C50 88 40 74 40 57 V35 Z" fill="#53C7E8"/>
+<path d="M64 42 L69 54 L82 55 L72 64 L75 77 L64 70 L53 77 L56 64 L46 55 L59 54 Z" fill="#FFC857"/>
+
+</g>
+</svg>

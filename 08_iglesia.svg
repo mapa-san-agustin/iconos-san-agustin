@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Iglesia</title>
+<desc id="desc">Templo religioso con cruz en la torre.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M28 53 L64 31 L100 53 V106 H28 Z" fill="#53C7E8"/>
+<path d="M18 54 L64 22 L110 54" fill="none" stroke="#2878E5" stroke-width="8"/>
+<path d="M56 76 Q64 62 72 76 V106 H56 Z" fill="#F28C45"/>
+<path d="M64 8 V34 M53 20 H75" fill="none" stroke="#FFC857" stroke-width="6"/>
+<path d="M37 62 H48 V75 H37 Z M80 62 H91 V75 H80 Z" fill="#FFFFFF"/>
+
+</g>
+</svg>

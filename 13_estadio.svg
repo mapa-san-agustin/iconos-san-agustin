@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Estadio</title>
+<desc id="desc">Instalación deportiva tipo estadio.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M18 49 Q64 14 110 49 V101 H18 Z" fill="#2878E5"/>
+<path d="M28 55 Q64 30 100 55 V91 H28 Z" fill="#53C7E8"/>
+<path d="M39 65 H89 V91 H39 Z" fill="#23B878"/>
+<path d="M64 65 V91 M64 78 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M18 101 H110" fill="none" stroke="#17324D" stroke-width="5"/>
+
+</g>
+</svg>

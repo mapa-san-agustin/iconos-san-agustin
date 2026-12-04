@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Torre del reloj</title>
+<desc id="desc">Torre urbana con reloj.</desc>
+<g stroke="#17324D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M36 28 H92 V108 H36 Z" fill="#53C7E8"/>
+<path d="M28 28 L64 10 L100 28 Z" fill="#2878E5"/>
+<circle cx="64" cy="51" r="17" fill="#FFC857"/>
+<circle cx="64" cy="51" r="12" fill="#FFFFFF"/>
+<path d="M64 42 V52 L72 57" fill="none" stroke="#17324D" stroke-width="3"/>
+<path d="M48 78 H80 V108 H48 Z" fill="#2878E5"/>
+
+</g>
+</svg>
