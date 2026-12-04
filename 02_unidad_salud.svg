@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Unidad de Salud</title>
+  <g fill="none" stroke="#168C8C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M28 104 V38 H100 V104"/>
+  <path d="M22 104 H106"/>
+  <path d="M52 38 V24 H76 V38"/>
+  <path d="M64 48 V76 M50 62 H78"/>
+  <path d="M40 88 H50 V104 H40 Z M78 88 H88 V104 H78 Z"/>
+  </g>
+</svg>
